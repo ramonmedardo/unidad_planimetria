@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261219181634FTUTRM</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261219181634SFIM5W</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Planimetría técnica para el diseño de interiores: leer y representar el espacio</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Cómo leer un plano arquitectónico</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ramón Medardo Rodríguez Mendoza</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Esta unidad didáctica tiene el propósito de desarrollar en los estudiantes de segundo semestre de la Licenciatura en Diseño de Interiores, en la asignatura Expresión Gráfica Arquitectónica la capacidad de interpretar y elaborar planos técnicos de espacios arquitectónicos, aplicando las convenciones de representación, escala, acotado y simbología propias de la expresión gráfica arquitectónica.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797695592655</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>0f2eb9a0-de8c-4782-a3f5-f84413bd023f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Bienvenida</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Bienvenida</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Bienvenida</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>0f2eb9a0-de8c-4782-a3f5-f84413bd023f</odePageId>
+      <odeBlockId>block-mxultpld-nq47zuoxz</odeBlockId>
+      <blockName>BIENVENIDA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>0f2eb9a0-de8c-4782-a3f5-f84413bd023f</odePageId>
+          <odeBlockId>block-mxultpld-nq47zuoxz</odeBlockId>
+          <odeIdeviceId>idevice-1797696070608-8rhfooonc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:10</dd></div><div class="inline"><dt><span title="Modalidad">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Bienvenido a la unidad didáctica Planimetría técnica para el diseño de interiores: leer y representar el espacio, de la asignatura Expresión Gráfica Arquitectónica.</p>
+<p>El plano es el lenguaje con el que el diseñador de interiores comunica sus ideas. En esta unidad aprenderás a leerlo y a construirlo, reconociendo las convenciones que hacen que un plano sea comprendido por cualquier profesional del sector.</p>
+<h6><strong>¿Qué lograrás al finalizar?</strong></h6>
+<ul>
+<li>Identificar los tipos de planos de un proyecto de interiores: planta, corte, alzado y planta de mobiliario.</li>
+<li>Interpretar las convenciones gráficas: tipos y grosores de línea, escalas, cotas y simbología.</li>
+<li>Relacionar los conceptos de la planimetría en un mapa conceptual.</li>
+<li>Aplicar lo aprendido en la lectura de planos mediante una evaluación en línea.<br /></li>
+</ul>
+<h6>¿Cómo está organizada la unidad?</h6>
+<ol>
+<li><strong>¿Qué sé del plano?</strong> Activa tus conocimientos previos con un mapa mental.</li>
+<li><strong>Fundamentos de la planimetría.</strong> Estudia los contenidos en un libro interactivo.</li>
+<li><strong>Ver para hacer.</strong> Observa en un video cómo se lee y se construye un plano.</li>
+<li><strong>Organizo el conocimiento.</strong> Relaciona los conceptos en un mapa conceptual.</li>
+<li><strong>Compruebo lo aprendido.</strong> Resuelve una evaluación en línea.</li>
+<li><strong>Cierre y proyección.</strong> Conecta lo aprendido con tu práctica de taller.<br /></li>
+</ol>
+<p>Recorre las páginas en orden con el menú lateral o las flechas de navegación. ¡Empecemos!</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/Plano_habitacion_planta_alzados.png" title="Planos técnicos habitación" width="1278" height="959" alt="Vistas acotadas de habitación" /><br /></p>
+<p><br /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797696070608-8rhfooonc","textInfoDurationInput":"00:10","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Modalidad","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:10</dd></div><div class=\"inline\"><dt><span title=\"Modalidad\">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Bienvenido a la unidad didáctica Planimetría técnica para el diseño de interiores: leer y representar el espacio, de la asignatura Expresión Gráfica Arquitectónica.</p>\n<p>El plano es el lenguaje con el que el diseñador de interiores comunica sus ideas. En esta unidad aprenderás a leerlo y a construirlo, reconociendo las convenciones que hacen que un plano sea comprendido por cualquier profesional del sector.</p>\n<h6><strong>¿Qué lograrás al finalizar?</strong></h6>\n<ul>\n<li>Identificar los tipos de planos de un proyecto de interiores: planta, corte, alzado y planta de mobiliario.</li>\n<li>Interpretar las convenciones gráficas: tipos y grosores de línea, escalas, cotas y simbología.</li>\n<li>Relacionar los conceptos de la planimetría en un mapa conceptual.</li>\n<li>Aplicar lo aprendido en la lectura de planos mediante una evaluación en línea.<br /></li>\n</ul>\n<h6>¿Cómo está organizada la unidad?</h6>\n<ol>\n<li><strong>¿Qué sé del plano?</strong> Activa tus conocimientos previos con un mapa mental.</li>\n<li><strong>Fundamentos de la planimetría.</strong> Estudia los contenidos en un libro interactivo.</li>\n<li><strong>Ver para hacer.</strong> Observa en un video cómo se lee y se construye un plano.</li>\n<li><strong>Organizo el conocimiento.</strong> Relaciona los conceptos en un mapa conceptual.</li>\n<li><strong>Compruebo lo aprendido.</strong> Resuelve una evaluación en línea.</li>\n<li><strong>Cierre y proyección.</strong> Conecta lo aprendido con tu práctica de taller.<br /></li>\n</ol>\n<p>Recorre las páginas en orden con el menú lateral o las flechas de navegación. ¡Empecemos!</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/Plano_habitacion_planta_alzados.png\" title=\"Planos técnicos habitación\" width=\"1278\" height=\"959\" alt=\"Vistas acotadas de habitación\" /><br /></p>\n<p><br /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxulm5i8-c85yvyg07</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. ¿Qué sé del plano?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿Qué sé del plano?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. ¿Qué sé del plano?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxulm5i8-c85yvyg07</odePageId>
+      <odeBlockId>block-mxumym54-l93rdors9</odeBlockId>
+      <blockName>CONOCIMIENTOS PREVIOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxulm5i8-c85yvyg07</odePageId>
+          <odeBlockId>block-mxumym54-l93rdors9</odeBlockId>
+          <odeIdeviceId>idevice-1797697979031-ctyt5j7p9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:15</dd></div><div class="inline"><dt><span title="Modalidad">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Antes de estudiar la planimetría, piensa en lo que ya sabes. Seguramente has visto planos en una inmobiliaria, en una obra o en un catálogo de muebles.</p>
+<p><strong>Instrucciones</strong></p>
+<ol>
+<li>Explora el mapa mental que encuentras abajo. Usa los botones – y + para alejar o acercar, y arrastra para recorrerlo. Parte del centro, Planimetría técnica en Diseño de Interiores, y recorre cada rama.</li>
+<li>Identifica qué conceptos ya conoces y cuáles son nuevos para ti.</li>
+<li>Responde en tu cuaderno de taller:
+<ul>
+<li>¿Qué tipos de planos reconoces en el mapa?</li>
+<li>¿Por qué crees que un plano necesita convenciones comunes?</li>
+<li>¿Qué concepto te genera más curiosidad?</li>
+</ul>
+</li>
+</ol>
+<p>Guarda tus respuestas: al final de la unidad volverás a ellas para comparar lo que sabías con lo que aprendiste.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797697979031-ctyt5j7p9","textInfoDurationInput":"00:15","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Modalidad","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:15</dd></div><div class=\"inline\"><dt><span title=\"Modalidad\">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Antes de estudiar la planimetría, piensa en lo que ya sabes. Seguramente has visto planos en una inmobiliaria, en una obra o en un catálogo de muebles.</p>\n<p><strong>Instrucciones</strong></p>\n<ol>\n<li>Explora el mapa mental que encuentras abajo. Usa los botones – y + para alejar o acercar, y arrastra para recorrerlo. Parte del centro, Planimetría técnica en Diseño de Interiores, y recorre cada rama.</li>\n<li>Identifica qué conceptos ya conoces y cuáles son nuevos para ti.</li>\n<li>Responde en tu cuaderno de taller:\n<ul>\n<li>¿Qué tipos de planos reconoces en el mapa?</li>\n<li>¿Por qué crees que un plano necesita convenciones comunes?</li>\n<li>¿Qué concepto te genera más curiosidad?</li>\n</ul>\n</li>\n</ol>\n<p>Guarda tus respuestas: al final de la unidad volverás a ellas para comparar lo que sabías con lo que aprendiste.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxulm5i8-c85yvyg07</odePageId>
+      <odeBlockId>block-mxunb45z-28aamp03f</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxulm5i8-c85yvyg07</odePageId>
+          <odeBlockId>block-mxunb45z-28aamp03f</odeBlockId>
+          <odeIdeviceId>idevice-1797698562262-s8nldnnlj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="100%" height="600" style="overflow: hidden; margin-bottom: 5px;" src="https://www.mindmeister.com/app/maps/public_map_shell/4131461524?width=600&amp;height=400&amp;z=auto">Tu navegador no puede mostrar marcos. Visita <a href="https://www.mindmeister.com/4131461524/planimetr-a-t-cnica-en-dise-o-de-interiores" target="_blank">Planimetría técnica en Diseño de Interiores</a> en MindMeister.</iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797698562262-s8nldnnlj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"100%\" height=\"600\" style=\"overflow: hidden; margin-bottom: 5px;\" src=\"https://www.mindmeister.com/app/maps/public_map_shell/4131461524?width=600&amp;height=400&amp;z=auto\">Tu navegador no puede mostrar marcos. Visita <a href=\"https://www.mindmeister.com/4131461524/planimetr-a-t-cnica-en-dise-o-de-interiores\" target=\"_blank\">Planimetría técnica en Diseño de Interiores</a> en MindMeister.</iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxulmkm7-mp4au2vfk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Fundamentos de la planimetría</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Fundamentos de la planimetría</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Fundamentos de la planimetría</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxulmkm7-mp4au2vfk</odePageId>
+      <odeBlockId>block-mxuotvmv-huvytkkih</odeBlockId>
+      <blockName>FUNDAMENTOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxulmkm7-mp4au2vfk</odePageId>
+          <odeBlockId>block-mxuotvmv-huvytkkih</odeBlockId>
+          <odeIdeviceId>idevice-1797701117287-hc9fo8h7c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>01:00</dd></div><div class="inline"><dt><span title="Modalidad">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Este es el corazón de la unidad. El <strong>Manual de planimetría técnica</strong> es un libro interactivo con figuras, una calculadora de escalas y ejercicios. En él encontrarás los conceptos que necesitas para leer y construir un plano.</p>
+<p><strong>Instrucciones</strong></p>
+<ol>
+<li>Recorre los cinco capítulos en orden:
+<ul>
+<li>Un espacio, varias vistas.</li>
+<li>Cada línea dice algo.</li>
+<li>Acotar es dar medidas reales.</li>
+<li>La escala relaciona el papel con la realidad.</li>
+<li>Del dibujo a la lámina.</li>
+</ul>
+</li>
+<li>Interactúa con las figuras y usa la calculadora de escalas con tus propios valores.</li>
+<li>Al final, resuelve la autoevaluación del manual para verificar tu comprensión.</li>
+<li>Consulta el glosario cada vez que encuentres un término nuevo.</li>
+</ol>
+<p>Si prefieres leerlo en pantalla completa, abre el <a href="https://ramonmedardo.github.io/manual-planimetria" title="Manual de planimetría técnica" target="_blank" rel="noopener">manual</a> en una pestaña nueva.</p>
+<p><iframe width="100%" height="750" style="border: 1px solid #ccc; border-radius: 6px;" src="https://ramonmedardo.github.io/manual-planimetria/" title="Manual de planimetría técnica" allowfullscreen="allowfullscreen"></iframe></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797701117287-hc9fo8h7c","textInfoDurationInput":"01:00","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Modalidad","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>01:00</dd></div><div class=\"inline\"><dt><span title=\"Modalidad\">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Este es el corazón de la unidad. El <strong>Manual de planimetría técnica</strong> es un libro interactivo con figuras, una calculadora de escalas y ejercicios. En él encontrarás los conceptos que necesitas para leer y construir un plano.</p>\n<p><strong>Instrucciones</strong></p>\n<ol>\n<li>Recorre los cinco capítulos en orden:\n<ul>\n<li>Un espacio, varias vistas.</li>\n<li>Cada línea dice algo.</li>\n<li>Acotar es dar medidas reales.</li>\n<li>La escala relaciona el papel con la realidad.</li>\n<li>Del dibujo a la lámina.</li>\n</ul>\n</li>\n<li>Interactúa con las figuras y usa la calculadora de escalas con tus propios valores.</li>\n<li>Al final, resuelve la autoevaluación del manual para verificar tu comprensión.</li>\n<li>Consulta el glosario cada vez que encuentres un término nuevo.</li>\n</ol>\n<p>Si prefieres leerlo en pantalla completa, abre el <a href=\"https://ramonmedardo.github.io/manual-planimetria\" title=\"Manual de planimetría técnica\" target=\"_blank\" rel=\"noopener\">manual</a> en una pestaña nueva.</p>\n<p><iframe width=\"100%\" height=\"750\" style=\"border: 1px solid #ccc; border-radius: 6px;\" src=\"https://ramonmedardo.github.io/manual-planimetria/\" title=\"Manual de planimetría técnica\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxulmwcv-f4yrgz9gc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Ver para hacer</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Ver para hacer</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Ver para hacer</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxulmwcv-f4yrgz9gc</odePageId>
+      <odeBlockId>block-mxuz00fd-ulf4yo37h</odeBlockId>
+      <blockName>DEL ESPACIO AL PLANO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxulmwcv-f4yrgz9gc</odePageId>
+          <odeBlockId>block-mxuz00fd-ulf4yo37h</odeBlockId>
+          <odeIdeviceId>idevice-1797718199592-2w0l3x681</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:20</dd></div><div class="inline"><dt><span title="Modalidad">Modalidad</span></dt><dd>Individual</dd></div></dl><p>En este video verás cómo una habitación se convierte en un plano. Una sierra imaginaria corta el espacio para obtener la planta y el corte, y una mirada de frente al muro produce el alzado.</p>
+<p><strong>Antes de ver el video, </strong>ten a mano el plano de la Bienvenida: te servirá para seguir las medidas.</p>
+<p><strong>Mientras lo ves,</strong> busca la respuesta a estas preguntas:</p>
+<ul>
+<li>¿A qué altura se corta la habitación para dibujar la planta y por qué?<br /></li>
+<li>¿Qué medidas te da la planta y cuáles no?</li>
+<li>¿En qué se diferencia un corte de un alzado?</li>
+<li>¿Qué significa cada tipo de línea?</li>
+</ul>
+<p><strong>El reto:</strong> a mitad del video aparece una pregunta. Pausa y piénsala antes de escuchar la respuesta.</p>
+<p>Puedes ver el video las veces que necesites. Si quieres, actívale los subtítulos.</p>
+<p><iframe width="100%" height="450" style="border: 0; border-radius: 6px;" src="https://www.youtube.com/embed/xd1IktYCvWA" title="Video: Del espacio al plano" allowfullscreen="allowfullscreen"></iframe></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797718199592-2w0l3x681","textInfoDurationInput":"00:20","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Modalidad","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:20</dd></div><div class=\"inline\"><dt><span title=\"Modalidad\">Modalidad</span></dt><dd>Individual</dd></div></dl><p>En este video verás cómo una habitación se convierte en un plano. Una sierra imaginaria corta el espacio para obtener la planta y el corte, y una mirada de frente al muro produce el alzado.</p>\n<p><strong>Antes de ver el video, </strong>ten a mano el plano de la Bienvenida: te servirá para seguir las medidas.</p>\n<p><strong>Mientras lo ves,</strong> busca la respuesta a estas preguntas:</p>\n<ul>\n<li>¿A qué altura se corta la habitación para dibujar la planta y por qué?<br /></li>\n<li>¿Qué medidas te da la planta y cuáles no?</li>\n<li>¿En qué se diferencia un corte de un alzado?</li>\n<li>¿Qué significa cada tipo de línea?</li>\n</ul>\n<p><strong>El reto:</strong> a mitad del video aparece una pregunta. Pausa y piénsala antes de escuchar la respuesta.</p>\n<p>Puedes ver el video las veces que necesites. Si quieres, actívale los subtítulos.</p>\n<p><iframe width=\"100%\" height=\"450\" style=\"border: 0; border-radius: 6px;\" src=\"https://www.youtube.com/embed/xd1IktYCvWA\" title=\"Video: Del espacio al plano\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxulnbbb-wpr18gdjx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Organizo el conocimiento</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Organizo el conocimiento</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Organizo el conocimiento</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxulnbbb-wpr18gdjx</odePageId>
+      <odeBlockId>block-mxuzw8ko-9v2o0l3v2</odeBlockId>
+      <blockName>CONCEPTOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxulnbbb-wpr18gdjx</odePageId>
+          <odeBlockId>block-mxuzw8ko-9v2o0l3v2</odeBlockId>
+          <odeIdeviceId>idevice-1797719703143-ligrg4dmy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:30</dd></div><div class="inline"><dt><span title="Modalidad">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Ya conoces los conceptos de la planimetría. Ahora es momento de ver cómo se relacionan entre sí. A diferencia del mapa mental, que parte de una idea central y se ramifica, el <strong>mapa conceptual</strong> une los conceptos con palabras de enlace que forman proposiciones: frases con sentido que puedes leer de un concepto a otro.</p>
+<p><strong>Instrucciones</strong></p>
+<ol>
+<li>Lee el mapa de arriba hacia abajo, desde el concepto más general hasta los más específicos.</li>
+<li>Sigue cada flecha y lee la proposición completa. Por ejemplo: la planta → muestra → largos y anchos.</li>
+<li>Elige tres proposiciones del mapa y explícalas con tus palabras en tu cuaderno de taller.</li>
+<li>Compara este mapa con el mapa mental de la página 2: ¿qué relaciones descubriste que antes no veías?</li>
+</ol>
+<p><strong>Para profundizar:</strong> construye tu propio mapa conceptual en CmapTools con al menos 8 conceptos. Puedes partir de este y agregar lo que aprendiste en el manual y el video.</p>
+<p><img src="{{context_path}}/content/resources/Mapa_conceptual_planimetria.png" title="Mapa conceptual sobre planimetría técnica" width="1278" height="1003" alt="Mapa conceptual sobre planimetría técnica: representación ortogonal, vistas, acotación, escalas y convenciones gráfica" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><em>Mapa conceptual de la planimetría técnica.</em></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797719703143-ligrg4dmy","textInfoDurationInput":"00:30","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Modalidad","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:30</dd></div><div class=\"inline\"><dt><span title=\"Modalidad\">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Ya conoces los conceptos de la planimetría. Ahora es momento de ver cómo se relacionan entre sí. A diferencia del mapa mental, que parte de una idea central y se ramifica, el <strong>mapa conceptual</strong> une los conceptos con palabras de enlace que forman proposiciones: frases con sentido que puedes leer de un concepto a otro.</p>\n<p><strong>Instrucciones</strong></p>\n<ol>\n<li>Lee el mapa de arriba hacia abajo, desde el concepto más general hasta los más específicos.</li>\n<li>Sigue cada flecha y lee la proposición completa. Por ejemplo: la planta → muestra → largos y anchos.</li>\n<li>Elige tres proposiciones del mapa y explícalas con tus palabras en tu cuaderno de taller.</li>\n<li>Compara este mapa con el mapa mental de la página 2: ¿qué relaciones descubriste que antes no veías?</li>\n</ol>\n<p><strong>Para profundizar:</strong> construye tu propio mapa conceptual en CmapTools con al menos 8 conceptos. Puedes partir de este y agregar lo que aprendiste en el manual y el video.</p>\n<p><img src=\"{{context_path}}/content/resources/Mapa_conceptual_planimetria.png\" title=\"Mapa conceptual sobre planimetría técnica\" width=\"1278\" height=\"1003\" alt=\"Mapa conceptual sobre planimetría técnica: representación ortogonal, vistas, acotación, escalas y convenciones gráfica\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><em>Mapa conceptual de la planimetría técnica.</em></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxulnwqf-8pati5nr2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Compruebo lo aprendido</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Compruebo lo aprendido</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Compruebo lo aprendido</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxulnwqf-8pati5nr2</odePageId>
+      <odeBlockId>block-mxv08ahc-ocv8cmgzs</odeBlockId>
+      <blockName>EVALUA LO QUE HAZ APRENDIDO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxulnwqf-8pati5nr2</odePageId>
+          <odeBlockId>block-mxv08ahc-ocv8cmgzs</odeBlockId>
+          <odeIdeviceId>idevice-1797720265487-mnyrfvldf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:30</dd></div><div class="inline"><dt><span title="Modalidad">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Llegó el momento de comprobar lo que aprendiste. Este test tiene <strong>12 preguntas</strong> sobre los cuatro temas de la unidad: representación ortogonal, convenciones gráficas, acotación y escalas.</p>
+<p><strong>Instrucciones</strong></p>
+<ol>
+<li>Responde el test que aparece abajo. Lee con atención el consentimiento informado antes de empezar.</li>
+<li>Cuando lo envíes, revisa tu puntaje y la retroalimentación de cada pregunta. Te indica por qué una respuesta es correcta o incorrecta.</li>
+<li>Si fallaste alguna pregunta, vuelve al capítulo del manual que trata ese tema antes de seguir.</li>
+</ol>
+<p><strong>¿Quieres practicar antes?</strong> Resuelve la versión gamificada en Wayground: mismas preguntas, con tiempo y puntaje en formato de juego.</p>
+<p><iframe width="100%" height="1200" style="border: 1px solid #ccc; border-radius: 6px;" src="https://docs.google.com/forms/d/e/1FAIpQLSeDopXVZeU0e7-Ceqd46Ifk87OHrwbSqfYCT1mwYAs_XFp2fg/viewform?embedded=true" title="Test de planimetría técnica" frameborder="0">Cargando…</iframe></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797720265487-mnyrfvldf","textInfoDurationInput":"00:30","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Modalidad","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:30</dd></div><div class=\"inline\"><dt><span title=\"Modalidad\">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Llegó el momento de comprobar lo que aprendiste. Este test tiene <strong>12 preguntas</strong> sobre los cuatro temas de la unidad: representación ortogonal, convenciones gráficas, acotación y escalas.</p>\n<p><strong>Instrucciones</strong></p>\n<ol>\n<li>Responde el test que aparece abajo. Lee con atención el consentimiento informado antes de empezar.</li>\n<li>Cuando lo envíes, revisa tu puntaje y la retroalimentación de cada pregunta. Te indica por qué una respuesta es correcta o incorrecta.</li>\n<li>Si fallaste alguna pregunta, vuelve al capítulo del manual que trata ese tema antes de seguir.</li>\n</ol>\n<p><strong>¿Quieres practicar antes?</strong> Resuelve la versión gamificada en Wayground: mismas preguntas, con tiempo y puntaje en formato de juego.</p>\n<p><iframe width=\"100%\" height=\"1200\" style=\"border: 1px solid #ccc; border-radius: 6px;\" src=\"https://docs.google.com/forms/d/e/1FAIpQLSeDopXVZeU0e7-Ceqd46Ifk87OHrwbSqfYCT1mwYAs_XFp2fg/viewform?embedded=true\" title=\"Test de planimetría técnica\" frameborder=\"0\">Cargando…</iframe></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxulo7ao-6kiklgvpz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Cierre y proyección</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Cierre y proyección</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. Cierre y proyección</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxulo7ao-6kiklgvpz</odePageId>
+      <odeBlockId>block-mxv0ok3c-u4sl02pln</odeBlockId>
+      <blockName>DEL PLANO AL TALLER</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxulo7ao-6kiklgvpz</odePageId>
+          <odeBlockId>block-mxv0ok3c-u4sl02pln</odeBlockId>
+          <odeIdeviceId>idevice-1797721024440-wv0b863kf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>02:00</dd></div><div class="inline"><dt><span title="Modalidad">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Has recorrido el camino completo: partiste de lo que sabías, estudiaste los fundamentos, viste cómo un espacio se convierte en plano, organizaste los conceptos y comprobaste tu aprendizaje. Ahora es momento de llevarlo a la práctica.</p>
+<p><strong>Vuelvo a mis respuestas iniciales</strong><br />Retoma lo que escribiste en tu cuaderno en la página <em>¿Qué sé del plano?</em> y responde:</p>
+<ul>
+<li>¿Qué sabías antes y qué sabes ahora?</li>
+<li>¿Qué concepto cambió tu forma de mirar un plano?</li>
+<li>¿Qué te sigue generando dudas?</li>
+</ul>
+<p><strong>Reto de taller: dibuja tu propia habitación</strong></p>
+<ol>
+<li>Elige una habitación de tu casa y mide sus largos, anchos y alturas, incluidas la puerta y la ventana.</li>
+<li>Dibuja a escala 1:50 su planta, un corte que pase por la ventana y el alzado de uno de sus muros.</li>
+<li>Aplica las convenciones: jerarquía de líneas, cotas completas, simbología de puertas y ventanas, y la línea de corte marcada en la planta.</li>
+<li>Organiza las tres vistas en una lámina con su cajetín.</li>
+<li>Toma una foto o escanea tu lámina y súbela a la tarea de la clase.</li>
+</ol>
+<p><strong>Antes de entregar, revisa que tu lámina:</strong></p>
+<ul>
+<li>tenga las tres vistas con su nombre y escala;</li>
+<li>diferencie lo cortado (línea gruesa) de lo visto (línea fina);</li>
+<li>esté acotada en metros, con cadenas de cotas completas;</li>
+<li>indique en la planta dónde pasa el corte y hacia dónde se mira.</li>
+</ul>
+<p>Toma como referencia el plano de la habitación de la Bienvenida. Lo que aprendiste en esta unidad es la base de todos los planos que dibujarás en tu carrera. ¡Buen trabajo!</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797721024440-wv0b863kf","textInfoDurationInput":"02:00","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Modalidad","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>02:00</dd></div><div class=\"inline\"><dt><span title=\"Modalidad\">Modalidad</span></dt><dd>Individual</dd></div></dl><p>Has recorrido el camino completo: partiste de lo que sabías, estudiaste los fundamentos, viste cómo un espacio se convierte en plano, organizaste los conceptos y comprobaste tu aprendizaje. Ahora es momento de llevarlo a la práctica.</p>\n<p><strong>Vuelvo a mis respuestas iniciales</strong><br />Retoma lo que escribiste en tu cuaderno en la página <em>¿Qué sé del plano?</em> y responde:</p>\n<ul>\n<li>¿Qué sabías antes y qué sabes ahora?</li>\n<li>¿Qué concepto cambió tu forma de mirar un plano?</li>\n<li>¿Qué te sigue generando dudas?</li>\n</ul>\n<p><strong>Reto de taller: dibuja tu propia habitación</strong></p>\n<ol>\n<li>Elige una habitación de tu casa y mide sus largos, anchos y alturas, incluidas la puerta y la ventana.</li>\n<li>Dibuja a escala 1:50 su planta, un corte que pase por la ventana y el alzado de uno de sus muros.</li>\n<li>Aplica las convenciones: jerarquía de líneas, cotas completas, simbología de puertas y ventanas, y la línea de corte marcada en la planta.</li>\n<li>Organiza las tres vistas en una lámina con su cajetín.</li>\n<li>Toma una foto o escanea tu lámina y súbela a la tarea de la clase.</li>\n</ol>\n<p><strong>Antes de entregar, revisa que tu lámina:</strong></p>\n<ul>\n<li>tenga las tres vistas con su nombre y escala;</li>\n<li>diferencie lo cortado (línea gruesa) de lo visto (línea fina);</li>\n<li>esté acotada en metros, con cadenas de cotas completas;</li>\n<li>indique en la planta dónde pasa el corte y hacia dónde se mira.</li>\n</ul>\n<p>Toma como referencia el plano de la habitación de la Bienvenida. Lo que aprendiste en esta unidad es la base de todos los planos que dibujarás en tu carrera. ¡Buen trabajo!</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxuloh0o-it5cupzc6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Referencias y créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Referencias y créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>8. Referencias y créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxuloh0o-it5cupzc6</odePageId>
+      <odeBlockId>block-mxv0ukz5-268zao6xj</odeBlockId>
+      <blockName>REFERENCIA Y CRÉDITOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxuloh0o-it5cupzc6</odePageId>
+          <odeBlockId>block-mxv0ukz5-268zao6xj</odeBlockId>
+          <odeIdeviceId>idevice-1797721305520-g6fs64kw4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Créditos</strong></p>
+<p><strong>Autor: </strong>Ramón Medardo Rodríguez Mendoza<br /><strong>Asignatura: </strong>Expresión Gráfica Arquitectónica, II semestre. Licenciatura en Diseño de Interiores.<br /><strong>Elaborado en el marco de:</strong> Tópicos para la Investigación en E-learning, Doctorado en Tecnología Educativa.<br /><strong>Licencia: </strong>Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p><strong>Recursos y herramientas</strong></p>
+<ul>
+<li><strong>Paquete didáctico:</strong> eXeLearning</li>
+<li><strong>Mapa mental:</strong> MindMeister</li>
+<li><strong>Mapa conceptual:</strong> CmapTools</li>
+<li><strong>Manual interactivo: </strong>HTML5, CSS y JavaScript, publicado en GitHub Pages</li>
+<li><strong>Video educativo:</strong> Adobe After Effects y Cinema 4D Lite, publicado en YouTube</li>
+<li><strong>Evaluación:</strong> Google Forms</li>
+<li><strong>Aula virtual:</strong> Google Classroom<br /></li>
+</ul>
+<p><strong>Referencias</strong></p>
+<p>Ausubel, D. P. (1968). <em>Educational psychology: A cognitive view.</em> Nueva York, NY: Holt, Rinehart and Winston.</p>
+<p>Boneu, J. M. (2007). Plataformas abiertas de e-learning para el soporte de contenidos educativos abiertos. <em>Revista de Universidad y Sociedad del Conocimiento (RUSC), 4</em>(1), 36–47.</p>
+<p>Buzan, T., y Buzan, B. (1996). <em>El libro de los mapas mentales: Cómo utilizar al máximo las capacidades de la mente</em>. Barcelona, España: Urano.</p>
+<p>Cabero Almenara, J. (2006). Bases pedagógicas del e-learning. <em>Revista de Universidad y Sociedad del Conocimiento (RUSC), 3</em>(1), 1–10.</p>
+<p>Davies, M. (2011). Concept mapping, mind mapping and argument mapping: What are the differences and do they matter? <em>Higher Education, 62</em>(3), 279–301. https://doi.org/10.1007/s10734-010-9387-6</p>
+<p>Ellis, R. K. (2009). <em>A field guide to learning management systems</em>. Alexandria, VA: ASTD Learning Circuits.</p>
+<p>Eppler, M. J. (2006). A comparison between concept maps, mind maps, conceptual diagrams, and visual metaphors as complementary tools for knowledge construction and sharing. <em>Information Visualization, 5</em>(3), 202–210. https://doi.org/10.1057/palgrave.ivs.9500131</p>
+<p>Flores Zavaleta, C. E. (2024). Revisión sistemática de la literatura sobre las tecnologías de e-proctoring para la supervisión de exámenes en educación superior: Entre la innovación y el daño. <em>Perfiles Educativos, 46</em>(185), 90–110. https://doi.org/10.22201/iisue.24486167e.2024.185.61323</p>
+<p>Francis, N. J., Jones, S., y Smith, D. P. (2025). Generative AI in higher education: Balancing innovation and integrity. <strong>British Journal of Biomedical Science, 81</strong>, Artículo 14048. https://doi.org/10.3389/bjbs.2024.14048</p>
+<p>Heil, J., e Ifenthaler, D. (2023). Online assessment in higher education: A systematic review. <em>Online Learning, 27</em>(1), 187–218. https://doi.org/10.24059/olj.v27i1.3398</p>
+<p>Liu, Q., Hu, A., y Daniel, B. (2025). Online assessment in higher education: A mapping review and narrative synthesis. <em>Research and Practice in Technology Enhanced Learning, 20</em>, Artículo 7. https://doi.org/10.58459/rptel.2025.20007</p>
+<p>Marín, V., Coiduras, J., Brescó, E., y Carrera, X. (2024). La evaluación en línea en el punto de mira: Un estudio de caso en la universidad española. <em>Revista Electrónica Educare, 28</em>(1), 1–23. https://doi.org/10.15359/ree.28-1.18426</p>
+<p>Nicol, D. J., y Macfarlane-Dick, D. (2006). Formative assessment and self-regulated learning: A model and seven principles of good feedback practice. <em>Studies in Higher Education, 31</em>(2), 199–218. https://doi.org/10.1080/03075070600572090</p>
+<p>Novak, J. D., y Cañas, A. J. (2006). <em>La teoría subyacente a los mapas conceptuales y a cómo construirlos</em> (Reporte Técnico IHMC CmapTools 2006-01). Pensacola, FL: Florida Institute for Human and Machine Cognition. Recuperado de https://facultadeducacion2.ucr.ac.cr/sites/default/files/images/Recursos/RecursosFE1/docs/TeoriaSubyacenteMapasConceptualeshq.pdf</p>
+<p>Novak, J. D., y Gowin, D. B. (1988). <em>Aprendiendo a aprender.</em> Barcelona, España: Martínez Roca.</p>
+<p>Osterlind, S. J. (2002). <em>Constructing test items</em> (2.ª ed.). Boston, MA: Kluwer Academic Publishers.</p>
+<p>Redhana, I. W., Widiastari, K., Samsudin, A., e Irwanto, I. (2021). Which is more effective, a mind map or a concept map learning strategy?<em> Cakrawala Pendidikan, 40</em>(2), 520–531. https://doi.org/10.21831/cp.v40i2.33031</p>
+<p>Schroeder, N. L., Nesbit, J. C., Anguiano, C. J., y Adesope, O. O. (2018). Studying and constructing concept maps: A meta-analysis. <em>Educational Psychology Review, 30</em>(2), 431–455. https://doi.org/10.1007/s10648-017-9403-9</p>
+<p>Shi, Y., Yang, H., Dou, Y., y Zeng, Y. (2023). Effects of mind mapping-based instruction on student cognitive learning outcomes: A meta-analysis. <em>Asia Pacific Education Review, 24</em>(3), 303–317. https://doi.org/10.1007/s12564-022-09746-9</p>
+<p>Watson, W. R., y Watson, S. L. (2007). An argument for clarity: What are learning management systems, what are they not, and what should they become? <em>TechTrends, 51</em>(2), 28–34.</p>
+<p>Willging, P., Astudillo, G., Francia, A., y Scagnoli, N. (2010). <em>Aprendiendo con tecnologías.</em> Santa Rosa, Argentina: Universidad Nacional de La Pampa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797721305520-g6fs64kw4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Créditos</strong></p>\n<p><strong>Autor: </strong>Ramón Medardo Rodríguez Mendoza<br /><strong>Asignatura: </strong>Expresión Gráfica Arquitectónica, II semestre. Licenciatura en Diseño de Interiores.<br /><strong>Elaborado en el marco de:</strong> Tópicos para la Investigación en E-learning, Doctorado en Tecnología Educativa.<br /><strong>Licencia: </strong>Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>\n<p><strong>Recursos y herramientas</strong></p>\n<ul>\n<li><strong>Paquete didáctico:</strong> eXeLearning</li>\n<li><strong>Mapa mental:</strong> MindMeister</li>\n<li><strong>Mapa conceptual:</strong> CmapTools</li>\n<li><strong>Manual interactivo: </strong>HTML5, CSS y JavaScript, publicado en GitHub Pages</li>\n<li><strong>Video educativo:</strong> Adobe After Effects y Cinema 4D Lite, publicado en YouTube</li>\n<li><strong>Evaluación:</strong> Google Forms</li>\n<li><strong>Aula virtual:</strong> Google Classroom<br /></li>\n</ul>\n<p><strong>Referencias</strong></p>\n<p>Ausubel, D. P. (1968). <em>Educational psychology: A cognitive view.</em> Nueva York, NY: Holt, Rinehart and Winston.</p>\n<p>Boneu, J. M. (2007). Plataformas abiertas de e-learning para el soporte de contenidos educativos abiertos. <em>Revista de Universidad y Sociedad del Conocimiento (RUSC), 4</em>(1), 36–47.</p>\n<p>Buzan, T., y Buzan, B. (1996). <em>El libro de los mapas mentales: Cómo utilizar al máximo las capacidades de la mente</em>. Barcelona, España: Urano.</p>\n<p>Cabero Almenara, J. (2006). Bases pedagógicas del e-learning. <em>Revista de Universidad y Sociedad del Conocimiento (RUSC), 3</em>(1), 1–10.</p>\n<p>Davies, M. (2011). Concept mapping, mind mapping and argument mapping: What are the differences and do they matter? <em>Higher Education, 62</em>(3), 279–301. https://doi.org/10.1007/s10734-010-9387-6</p>\n<p>Ellis, R. K. (2009). <em>A field guide to learning management systems</em>. Alexandria, VA: ASTD Learning Circuits.</p>\n<p>Eppler, M. J. (2006). A comparison between concept maps, mind maps, conceptual diagrams, and visual metaphors as complementary tools for knowledge construction and sharing. <em>Information Visualization, 5</em>(3), 202–210. https://doi.org/10.1057/palgrave.ivs.9500131</p>\n<p>Flores Zavaleta, C. E. (2024). Revisión sistemática de la literatura sobre las tecnologías de e-proctoring para la supervisión de exámenes en educación superior: Entre la innovación y el daño. <em>Perfiles Educativos, 46</em>(185), 90–110. https://doi.org/10.22201/iisue.24486167e.2024.185.61323</p>\n<p>Francis, N. J., Jones, S., y Smith, D. P. (2025). Generative AI in higher education: Balancing innovation and integrity. <strong>British Journal of Biomedical Science, 81</strong>, Artículo 14048. https://doi.org/10.3389/bjbs.2024.14048</p>\n<p>Heil, J., e Ifenthaler, D. (2023). Online assessment in higher education: A systematic review. <em>Online Learning, 27</em>(1), 187–218. https://doi.org/10.24059/olj.v27i1.3398</p>\n<p>Liu, Q., Hu, A., y Daniel, B. (2025). Online assessment in higher education: A mapping review and narrative synthesis. <em>Research and Practice in Technology Enhanced Learning, 20</em>, Artículo 7. https://doi.org/10.58459/rptel.2025.20007</p>\n<p>Marín, V., Coiduras, J., Brescó, E., y Carrera, X. (2024). La evaluación en línea en el punto de mira: Un estudio de caso en la universidad española. <em>Revista Electrónica Educare, 28</em>(1), 1–23. https://doi.org/10.15359/ree.28-1.18426</p>\n<p>Nicol, D. J., y Macfarlane-Dick, D. (2006). Formative assessment and self-regulated learning: A model and seven principles of good feedback practice. <em>Studies in Higher Education, 31</em>(2), 199–218. https://doi.org/10.1080/03075070600572090</p>\n<p>Novak, J. D., y Cañas, A. J. (2006). <em>La teoría subyacente a los mapas conceptuales y a cómo construirlos</em> (Reporte Técnico IHMC CmapTools 2006-01). Pensacola, FL: Florida Institute for Human and Machine Cognition. Recuperado de https://facultadeducacion2.ucr.ac.cr/sites/default/files/images/Recursos/RecursosFE1/docs/TeoriaSubyacenteMapasConceptualeshq.pdf</p>\n<p>Novak, J. D., y Gowin, D. B. (1988). <em>Aprendiendo a aprender.</em> Barcelona, España: Martínez Roca.</p>\n<p>Osterlind, S. J. (2002). <em>Constructing test items</em> (2.ª ed.). Boston, MA: Kluwer Academic Publishers.</p>\n<p>Redhana, I. W., Widiastari, K., Samsudin, A., e Irwanto, I. (2021). Which is more effective, a mind map or a concept map learning strategy?<em> Cakrawala Pendidikan, 40</em>(2), 520–531. https://doi.org/10.21831/cp.v40i2.33031</p>\n<p>Schroeder, N. L., Nesbit, J. C., Anguiano, C. J., y Adesope, O. O. (2018). Studying and constructing concept maps: A meta-analysis. <em>Educational Psychology Review, 30</em>(2), 431–455. https://doi.org/10.1007/s10648-017-9403-9</p>\n<p>Shi, Y., Yang, H., Dou, Y., y Zeng, Y. (2023). Effects of mind mapping-based instruction on student cognitive learning outcomes: A meta-analysis. <em>Asia Pacific Education Review, 24</em>(3), 303–317. https://doi.org/10.1007/s12564-022-09746-9</p>\n<p>Watson, W. R., y Watson, S. L. (2007). An argument for clarity: What are learning management systems, what are they not, and what should they become? <em>TechTrends, 51</em>(2), 28–34.</p>\n<p>Willging, P., Astudillo, G., Francia, A., y Scagnoli, N. (2010). <em>Aprendiendo con tecnologías.</em> Santa Rosa, Argentina: Universidad Nacional de La Pampa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
